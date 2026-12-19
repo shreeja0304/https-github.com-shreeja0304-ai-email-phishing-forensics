@@ -110,8 +110,22 @@ def _ingest_files_and_analyze(file_tuples: List[tuple[str, bytes]], enable_onlin
         st.session_state["email_records"] = existing
         _rerun_analysis(enable_online_enrichment=enable_online)
         st.success(f"Acquired and analyzed {len(new_records)} email(s) across {len(file_tuples) - len(errors_all)} evidence file(s).")
-    for w in warnings_all[:10]:
-        st.warning(w)
+    elif vault.items:
+        # Ensure integrity status updates even when an uploaded archive contained no supported email files
+        st.session_state["integrity_summary"] = vault.verify_all(stage="POST_INGEST")
+        st.info(
+            "Evidence file(s) were hashed and stored in the vault, but **0 supported email records** "
+            "(`.eml`, `.json`, `.csv`) were found inside. Upload `.eml`/`.json`/`.csv` files or a ZIP containing them."
+        )
+    if warnings_all:
+        skipped_unsup = [w for w in warnings_all if w.startswith("Skipped unsupported archive member:")]
+        other_warns = [w for w in warnings_all if not w.startswith("Skipped unsupported archive member:")]
+        if skipped_unsup:
+            preview = ", ".join(w.replace("Skipped unsupported archive member: ", "") for w in skipped_unsup[:5])
+            extra = f" (+{len(skipped_unsup) - 5} more)" if len(skipped_unsup) > 5 else ""
+            st.warning(f"Skipped {len(skipped_unsup)} unsupported archive member(s): {preview}{extra}")
+        for w in other_warns[:8]:
+            st.warning(w)
     for e in errors_all:
         st.error(e)
 
