@@ -1,0 +1,27 @@
+From: "Dr. Meera Patel" <dr.patel@university.edu>
+To: msc.student@university.edu
+Cc: forensics.lab@university.edu
+Reply-To: dr.patel@university.edu
+Return-Path: <dr.patel@university.edu>
+Subject: M.Sc. Digital Forensics Seminar Schedule - Friday 2 PM
+Date: Thu, 17 Dec 2026 10:30:00 +0530
+Message-ID: <20261217103000.12345@university.edu>
+Received: from mail.university.edu (mail.university.edu [192.0.2.15])
+    by mx.university.edu with ESMTPS id lmn001; Thu, 17 Dec 2026 10:30:00 +0530
+Authentication-Results: mx.university.edu;
+    spf=pass smtp.mailfrom=dr.patel@university.edu;
+    dkim=pass header.d=university.edu;
+    dmarc=pass header.from=university.edu
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello everyone,
+
+Just a reminder that our weekly Digital Forensics and Information Security seminar will take place this Friday at 2:00 PM in Lab 302.
+
+You can download the reading list from the department portal:
+https://university.edu/forensics/seminar-reading-list
+
+Best regards,
+Dr. Meera Patel
+(SYNTHETIC DEMONSTRATION EMAIL)

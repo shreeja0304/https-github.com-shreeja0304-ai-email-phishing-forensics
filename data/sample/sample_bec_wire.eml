@@ -1,0 +1,30 @@
+From: "Accounts Payable" <finance@docusign-invoice-pay.buzz>
+To: accounts@northstar-tech.org
+Reply-To: billing.desk@outlook.com
+Return-Path: <noreply@bulk-sender.work>
+Subject: Overdue Invoice #8841 - Immediate Wire Transfer Required
+Date: Wed, 16 Dec 2026 09:05:11 +0000
+Message-ID: <inv8841@bulk-sender.work>
+Received: from mail.bulk-sender.work ([203.0.113.88])
+    by mx.northstar-tech.org with ESMTP id qwe456; Wed, 16 Dec 2026 09:05:11 +0000
+Authentication-Results: mx.northstar-tech.org;
+    spf=softfail smtp.mailfrom=noreply@bulk-sender.work;
+    dkim=none;
+    dmarc=fail header.from=docusign-invoice-pay.buzz
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY_BEC_02"
+
+--BOUNDARY_BEC_02
+Content-Type: text/plain; charset="utf-8"
+
+Final notice regarding overdue invoice #8841.
+Please open the attached macro-enabled invoice and process the wire transfer immediately today.
+SYNTHETIC DEMONSTRATION EMAIL FOR M.SC. FORENSICS PROJECT.
+
+--BOUNDARY_BEC_02
+Content-Type: application/vnd.ms-word.document.macroEnabled.12; name="Invoice_8841.docm"
+Content-Disposition: attachment; filename="Invoice_8841.docm"
+
+SYNTHETIC_HARMLESS_DOCM_PLACEHOLDER_NOT_A_REAL_MACRO
+
+--BOUNDARY_BEC_02--

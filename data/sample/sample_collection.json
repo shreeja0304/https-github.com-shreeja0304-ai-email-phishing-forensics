@@ -1,0 +1,39 @@
+{
+  "dataset_note": "SYNTHETIC DEMONSTRATION EVIDENCE — NOT REAL PERSONAL EMAILS",
+  "emails": [
+    {
+      "email_id": "SYN-JSON-001",
+      "from": "Apple Support <verify@xn--pple-43d.support>",
+      "to": "user@example.org",
+      "reply_to": "claims@yahoo.com",
+      "return_path": "bounces@xn--pple-43d.support",
+      "subject": "Unauthorized login on your Apple ID - verify immediately",
+      "date": "Thu, 17 Dec 2026 02:14:00 +0000",
+      "message_id": "<99812@xn--pple-43d.support>",
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail",
+      "received": [
+        "from [198.51.100.77] by mx.example.org with SMTP; Thu, 17 Dec 2026 02:14:00 +0000"
+      ],
+      "body": "We blocked an unauthorized login. Enter your password and OTP at https://xn--pple-43d.support/unlock/session?next=https://evil.example/reset within 12 hours."
+    },
+    {
+      "email_id": "SYN-JSON-002",
+      "from": "Monthly Tech Digest <digest@tech-newsletter.org>",
+      "to": "reader@example.org",
+      "reply_to": "editor@tech-newsletter.org",
+      "return_path": "bounces@mailer-service.net",
+      "subject": "December Issue: Open-Source DFIR Tools",
+      "date": "Wed, 16 Dec 2026 08:00:00 +0000",
+      "message_id": "<dec2026@tech-newsletter.org>",
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass",
+      "received": [
+        "from mail.mailer-service.net ([192.0.2.90]) by mx.example.org with ESMTPS; Wed, 16 Dec 2026 08:00:00 +0000"
+      ],
+      "body": "Read this month's summary of Volatility, Autopsy, and email header forensics techniques at https://tech-newsletter.org/issues/december-2026."
+    }
+  ]
+}

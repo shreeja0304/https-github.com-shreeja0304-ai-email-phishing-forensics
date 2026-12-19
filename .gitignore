@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets & environment
+.env
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Runtime forensic evidence & sensitive user uploads (NEVER commit real evidence)
+data/evidence/*
+!data/evidence/.gitkeep
+data/parsed/*
+!data/parsed/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# External large datasets
+data/datasets/raw/
+data/datasets/private/
+*.mbox
+*.pst
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

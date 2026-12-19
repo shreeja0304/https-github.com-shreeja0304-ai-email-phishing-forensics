@@ -1,0 +1,130 @@
+{
+  "model_version": "v20261219-094305",
+  "algorithm": "Random Forest",
+  "calibrated": false,
+  "dataset_label": "synthetic_demo_training_dataset.csv (SYNTHETIC)",
+  "is_synthetic_dataset": true,
+  "trained_utc": "2026-12-19T09:43:05+00:00",
+  "total_samples": 160,
+  "legitimate_samples": 80,
+  "phishing_samples": 80,
+  "feature_names": [
+    "reply_to_mismatch",
+    "return_path_mismatch",
+    "display_name_spoof",
+    "sender_domain_suspicious",
+    "sender_domain_length",
+    "sender_domain_entropy",
+    "spf_fail",
+    "spf_missing",
+    "dkim_fail",
+    "dkim_missing",
+    "dmarc_fail",
+    "dmarc_missing",
+    "header_anomaly_count",
+    "routing_hop_count",
+    "url_count",
+    "suspicious_url_count",
+    "ip_url_count",
+    "shortener_url_count",
+    "lookalike_url_count",
+    "unicode_url_count",
+    "misleading_anchor_count",
+    "hidden_link_count",
+    "max_url_length",
+    "avg_url_risk_score",
+    "urgency_indicator",
+    "credential_indicator",
+    "html_form_present",
+    "html_plain_mismatch",
+    "attachment_count",
+    "dangerous_attachment_count",
+    "macro_attachment_count",
+    "ext_mismatch_count",
+    "subject_length",
+    "subject_exclamations",
+    "body_length"
+  ],
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        20,
+        0
+      ],
+      [
+        0,
+        20
+      ]
+    ],
+    "test_samples": 40,
+    "train_samples": 120
+  },
+  "top_numeric_features": [
+    {
+      "feature": "sender_domain_length",
+      "label": "Sender domain length",
+      "importance": 0.0674
+    },
+    {
+      "feature": "urgency_indicator",
+      "label": "Urgency/threat language cues",
+      "importance": 0.0659
+    },
+    {
+      "feature": "header_anomaly_count",
+      "label": "Total header anomaly count",
+      "importance": 0.0606
+    },
+    {
+      "feature": "return_path_mismatch",
+      "label": "Return-Path domain mismatch",
+      "importance": 0.0584
+    },
+    {
+      "feature": "sender_domain_entropy",
+      "label": "Sender domain randomness (entropy)",
+      "importance": 0.0484
+    },
+    {
+      "feature": "credential_indicator",
+      "label": "Credential/financial request cues",
+      "importance": 0.0444
+    },
+    {
+      "feature": "spf_fail",
+      "label": "SPF failure/softfail",
+      "importance": 0.0372
+    },
+    {
+      "feature": "sender_domain_suspicious",
+      "label": "Suspicious sender domain traits",
+      "importance": 0.0274
+    },
+    {
+      "feature": "dmarc_fail",
+      "label": "DMARC failure",
+      "importance": 0.0239
+    },
+    {
+      "feature": "subject_length",
+      "label": "Subject line length",
+      "importance": 0.0224
+    },
+    {
+      "feature": "reply_to_mismatch",
+      "label": "From vs Reply-To domain mismatch",
+      "importance": 0.0194
+    },
+    {
+      "feature": "suspicious_url_count",
+      "label": "High/medium-risk URL count",
+      "importance": 0.0173
+    }
+  ],
+  "warning": "Model trained on synthetic demonstration dataset. Do not cite these metrics as real-world detection accuracy."
+}
